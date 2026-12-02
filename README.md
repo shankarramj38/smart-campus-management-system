@@ -139,6 +139,24 @@ Through this project, I gained practical experience in:
 - Testing REST APIs using Postman
 - Managing source code using Git and GitHub
 
+## Application Screenshots
+
+### Welcome Page
+![Welcome Page](screenshots/welcome.png)
+
+### Student Dashboard
+![Student Dashboard](screenshots/student-dashboard.png)
+
+### Resource Management
+![Resources Page](screenshots/resources.png)
+
+### Student Bookings
+![Bookings Page](screenshots/bookings.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+
 ## Author
 
 **J Shankar Ram**
