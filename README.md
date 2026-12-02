@@ -144,18 +144,23 @@ Through this project, I gained practical experience in:
 ### Welcome Page
 ![Welcome Page](screenshots/welcome.png)
 
+### Student Login
+![Student Login](screenshots/student-login.png)
+
+### Student Login
+![Student Login](screenshots/student-login.png)
+
 ### Student Dashboard
 ![Student Dashboard](screenshots/student-dashboard.png)
 
-### Resource Management
-![Resources Page](screenshots/resources.png)
-
-### Student Bookings
-![Bookings Page](screenshots/bookings.png)
+### Admin Login
+![Admin Login](screenshots/admin-login.png)
 
 ### Admin Dashboard
 ![Admin Dashboard](screenshots/admin-dashboard.png)
 
+### Admin Recent Activity
+![Admin Recent Activity](screenshots/admin-recent-activity.png)
 
 ## Author
 
