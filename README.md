@@ -147,19 +147,14 @@ Through this project, I gained practical experience in:
 ### Student Login
 ![Student Login](screenshots/student-login.png)
 
-### Student Login
-![Student Login](screenshots/student-login.png)
 
-### Student Dashboard
-![Student Dashboard](screenshots/student-dashboard.png)
-
-### Admin Login
+###Student Dashboard
 ![Admin Login](screenshots/admin-login.png)
 
-### Admin Dashboard
+### Admin  Login
 ![Admin Dashboard](screenshots/admin-dashboard.png)
 
-### Admin Recent Activity
+### Admin  Dashboard
 ![Admin Recent Activity](screenshots/admin-recent-activity.png)
 
 ## Author
