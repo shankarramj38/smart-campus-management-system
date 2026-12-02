@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Bookings</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body.admin-bookings {
+            margin: 0;
+            background: #f4f6ef;
+            color: #303b27;
+            font-family: Arial, sans-serif;
+        }
+
+        .admin-bookings > h1 {
+            background: #556b2f;
+            color: white;
+            padding: 25px 35px;
+            margin: 0;
+            font-size: 26px;
+        }
+
+        .admin-bookings .container {
+            max-width: 1250px;
+            margin: 35px auto;
+            padding: 0 25px;
+        }
+
+        .admin-bookings .back-btn {
+            background: #556b2f;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 7px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .admin-bookings .back-btn:hover {
+            background: #405321;
+        }
+
+        .admin-bookings .table-wrapper {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid #e1e6d8;
+            box-shadow: 0 4px 15px rgba(55, 75, 35, 0.07);
+            overflow-x: auto;
+        }
+
+        .admin-bookings table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 850px;
+            border: none;
+        }
+
+        .admin-bookings th {
+            background: #556b2f;
+            color: white;
+            padding: 15px 12px;
+            text-align: left;
+            font-size: 14px;
+            white-space: nowrap;
+        }
+
+        .admin-bookings td {
+            padding: 14px 12px;
+            border-bottom: 1px solid #e5e9df;
+            color: #404a36;
+            font-size: 14px;
+        }
+
+        .admin-bookings tbody tr:hover {
+            background: #f4f6ef;
+        }
+
+        .admin-bookings tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .admin-bookings button {
+            background: #556b2f;
+            color: white;
+            border: none;
+            padding: 8px 13px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .admin-bookings button:hover {
+            background: #405321;
+        }
+
+        @media (max-width: 600px) {
+            .admin-bookings > h1 {
+                padding: 20px;
+                font-size: 21px;
+            }
+
+            .admin-bookings .container {
+                padding: 0 12px;
+            }
+
+            .admin-bookings .table-wrapper {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body class="admin-bookings">
+
+<h1>Manage Student Bookings</h1>
+
+<div class="container">
+
+    <button class="back-btn"
+            onclick="window.location.href='admin-dashboard.html'">
+        ← Back to Dashboard
+    </button>
+
+    <div class="table-wrapper">
+
+        <table>
+            <thead>
+            <tr>
+                <th>Booking ID</th>
+                <th>Student</th>
+                <th>Resource</th>
+                <th>Date</th>
+                <th>Purpose</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+            </thead>
+
+            <tbody id="bookingTableBody">
+            <tr>
+                <td colspan="7">Loading bookings...</td>
+            </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+</div>
+
+<script src="admin-bookings.js"></script>
+
+</body>
+</html>

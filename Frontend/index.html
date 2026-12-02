@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Campus Management System</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #F4F6EF;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 850px;
+            background: white;
+            padding: 55px 35px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+        }
+
+        .logo {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            color: #405321;
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            color: #718746;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        .description {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 35px;
+        }
+
+        .login-options {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .login-card {
+            width: 260px;
+            padding: 28px 20px;
+            border: 1px solid #e1e6d8;
+            border-radius: 14px;
+            background: #FAFBF8;
+        }
+
+        .login-card h2 {
+            color: #405321;
+            margin-bottom: 12px;
+        }
+
+        .login-card p {
+            color: #666;
+            margin-bottom: 22px;
+        }
+
+        .login-card a {
+            display: block;
+            padding: 13px;
+            background: #556B2F;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .login-card a:hover {
+            background: #405321;
+        }
+
+        footer {
+            margin-top: 40px;
+            color: #888;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 25px;
+            }
+
+            .container {
+                padding: 35px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+    <div class="logo">🎓</div>
+
+    <h1>Smart Campus</h1>
+
+    <p class="subtitle">
+        Resource & Issue Management System
+    </p>
+
+    <p class="description">
+        Welcome to the Smart Campus platform.
+        Manage campus resources, book facilities,
+        report issues and track updates through
+        one centralized system.
+    </p>
+
+    <div class="login-options">
+
+        <div class="login-card">
+            <h2>🎓 Student Portal</h2>
+            <p>Book campus resources and manage your issues.</p>
+            <a href="login.html">Student Login</a>
+        </div>
+
+        <div class="login-card">
+            <h2>🛡️ Admin Portal</h2>
+            <p>Manage students, resources, bookings and issues.</p>
+            <a href="admin-login.html">Admin Login</a>
+        </div>
+
+    </div>
+
+    <footer>
+        Smart Campus Management System | 2026
+    </footer>
+
+</div>
+</body>
+</html>

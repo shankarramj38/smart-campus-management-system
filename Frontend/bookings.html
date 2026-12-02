@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Bookings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Smart Campus Management</h1>
+
+<div class="login-container">
+    <h2>Book a Campus Resource</h2>
+
+    <form id="bookingForm">
+
+        <input type="number" id="studentId"
+               placeholder="Student ID" required>
+
+        <input type="text" id="resourceName"
+               list="resourceOptions"
+               placeholder="Type Resource Name"
+               autocomplete="off" required>
+
+        <datalist id="resourceOptions">
+        </datalist>
+
+        <input type="date" id="bookingDate" min required>
+
+        <input type="text" id="purpose"
+               placeholder="Purpose of Booking" required>
+
+        <button type="submit">Submit Booking</button>
+
+    </form>
+</div>
+
+<script src="bookings.js"></script>
+
+</body>
+</html>

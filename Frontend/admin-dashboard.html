@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Admin Dashboard Theme */
+        body.admin-dashboard {
+            margin: 0;
+            background: #f4f6ef;
+            color: #303b27;
+            font-family: Arial, sans-serif;
+            text-align: left;
+        }
+
+        .admin-dashboard > h1 {
+            margin: 0;
+            padding: 25px 35px;
+            background: #556b2f;
+            color: white;
+            font-size: 26px;
+        }
+
+        .admin-dashboard .container {
+            max-width: 1250px;
+            margin: 30px auto;
+            padding: 0 25px;
+        }
+
+        .admin-dashboard h2 {
+            color: #405321;
+            margin-top: 30px;
+            margin-bottom: 18px;
+        }
+
+        .admin-dashboard h3 {
+            color: #556b2f;
+        }
+
+        .admin-dashboard #welcomeMessage {
+            color: #65734f;
+            font-size: 16px;
+        }
+
+        .admin-dashboard button {
+            background: #556b2f;
+            color: white;
+            border: none;
+            padding: 11px 18px;
+            border-radius: 7px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .admin-dashboard button:hover {
+            background: #405321;
+        }
+
+        .admin-dashboard #logoutBtn {
+            background: #718746;
+            margin: 10px 0 20px;
+        }
+
+        .admin-dashboard .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 20px;
+            justify-content: stretch;
+        }
+
+        .admin-dashboard .card {
+            background: white;
+            padding: 22px;
+            border-radius: 12px;
+            border: 1px solid #e1e6d8;
+            border-left: 5px solid #718746;
+            box-shadow: 0 3px 12px rgba(55, 75, 35, 0.07);
+            text-align: left;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .admin-dashboard .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 18px rgba(55, 75, 35, 0.12);
+        }
+
+        /* Campus overview number cards */
+        .admin-dashboard .overview .card p {
+            color: #405321;
+            font-size: 30px;
+            font-weight: bold;
+            margin: 12px 0 0;
+        }
+
+        /* Recent activity */
+        .admin-dashboard .recent-activity .card {
+            min-height: 150px;
+        }
+
+        .admin-dashboard #recentBookings,
+        .admin-dashboard #recentIssues {
+            line-height: 1.7;
+            color: #505a46;
+        }
+
+        .admin-dashboard .recent-item {
+            padding: 10px 0;
+            border-bottom: 1px solid #e1e6d8;
+        }
+
+        .admin-dashboard .recent-item p {
+            margin: 4px 0;
+        }
+
+        .admin-dashboard .status-badge {
+            display: inline-block;
+            padding: 4px 9px;
+            border-radius: 5px;
+            font-size: 12px;
+            font-weight: bold;
+            background: #edf1e5;
+            color: #405321;
+        }
+
+        /* Management cards */
+        .admin-dashboard .management .card p {
+            color: #65734f;
+            line-height: 1.5;
+            font-size: 14px;
+        }
+
+        .admin-dashboard .management .card button {
+            margin-top: 8px;
+        }
+
+        @media (max-width: 600px) {
+            .admin-dashboard > h1 {
+                padding: 20px;
+                font-size: 21px;
+            }
+
+            .admin-dashboard .container {
+                padding: 0 15px;
+            }
+
+            .admin-dashboard .features {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body class="admin-dashboard">
+
+<h1>Smart Campus Management</h1>
+
+<div class="container">
+
+    <h2>Admin Dashboard</h2>
+
+    <p id="welcomeMessage">Welcome, Admin!</p>
+
+    <button id="logoutBtn">Logout</button>
+
+    <!-- Campus Overview -->
+    <h3>Campus Overview</h3>
+
+    <div class="features overview">
+
+        <div class="card">
+            <h3>Total Students</h3>
+            <p id="totalStudents">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Resources</h3>
+            <p id="totalResources">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Available Resources</h3>
+            <p id="availableResources">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Unavailable Resources</h3>
+            <p id="unavailableResources">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Bookings</h3>
+            <p id="totalBookings">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Approved Bookings</h3>
+            <p id="approvedBookings">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Rejected Bookings</h3>
+            <p id="rejectedBookings">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Issues</h3>
+            <p id="totalIssues">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Open Issues</h3>
+            <p id="openIssues">0</p>
+        </div>
+
+        <div class="card">
+            <h3>In Progress Issues</h3>
+            <p id="inProgressIssues">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Resolved Issues</h3>
+            <p id="resolvedIssues">0</p>
+        </div>
+
+    </div>
+
+    <!-- Recent Activity -->
+    <h2>Recent Activity</h2>
+
+    <div class="features recent-activity">
+
+        <div class="card">
+            <h3>Recent Bookings</h3>
+            <div id="recentBookings">
+                Loading recent bookings...
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Recent Issues</h3>
+            <div id="recentIssues">
+                Loading recent issues...
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Management Section -->
+    <h2>Management</h2>
+
+    <div class="features management">
+
+        <div class="card">
+            <h3>Manage Bookings</h3>
+            <p>View and manage student bookings.</p>
+            <button onclick="window.location.href='admin-bookings.html'">
+                View Bookings
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Manage Issues</h3>
+            <p>View and update reported issues.</p>
+            <button onclick="window.location.href='admin-issues.html'">
+                Manage Issues
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Manage Resources</h3>
+            <p>Add, edit and delete campus resources.</p>
+            <button onclick="window.location.href='admin-resources.html'">
+                Manage Resources
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Manage Students</h3>
+            <p>View all registered students.</p>
+            <button onclick="window.location.href='admin-students.html'">
+                View Students
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Admin Authentication Check -->
+<script>
+    const currentAdmin = JSON.parse(localStorage.getItem("admin"));
+
+    if (!currentAdmin) {
+        window.location.href = "admin-login.html";
+    } else {
+        document.getElementById("welcomeMessage").textContent =
+            "Welcome, " + currentAdmin.username;
+    }
+
+    document.getElementById("logoutBtn").addEventListener("click", function() {
+        localStorage.removeItem("admin");
+        sessionStorage.removeItem("adminAuthHeader");
+        window.location.href = "admin-login.html";
+    });
+</script>
+
+<!-- Dashboard Statistics -->
+<script src="admin-dashboard.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Resources | Smart Campus</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body.admin-resources {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background: #f4f6ef;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+
+        .admin-resources h1 {
+            background: #556b2f;
+            color: white;
+            padding: 25px;
+            margin: 0 0 35px;
+            text-align: center;
+        }
+
+        .admin-resources .container {
+            width: 92%;
+            max-width: 1200px;
+            margin: 0 auto 40px;
+            padding: 25px;
+            background: white;
+            border-radius: 14px;
+            box-shadow: 0 5px 20px rgba(55, 75, 35, 0.08);
+            box-sizing: border-box;
+            overflow-x: auto;
+        }
+
+        .admin-resources h2 {
+            color: #556b2f;
+            margin: 25px 0 18px;
+        }
+
+        .admin-resources button {
+            background: #556b2f;
+            color: white;
+            border: none;
+            padding: 11px 18px;
+            border-radius: 7px;
+            cursor: pointer;
+            font-weight: bold;
+            margin: 5px 5px 15px 0;
+        }
+
+        .admin-resources button:hover {
+            background: #405321;
+        }
+
+        .admin-resources form {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 15px;
+            padding: 20px;
+            background: #f8f9f5;
+            border: 1px solid #e1e6d8;
+            border-radius: 10px;
+        }
+
+        .admin-resources input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #d5ddc9;
+            border-radius: 7px;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+
+        .admin-resources input:focus {
+            outline: none;
+            border-color: #718746;
+            box-shadow: 0 0 5px rgba(85, 107, 47, 0.2);
+        }
+
+        .admin-resources form button {
+            grid-column: 1 / -1;
+            justify-self: start;
+            margin: 0;
+        }
+
+        .admin-resources table {
+            width: 100%;
+            min-width: 750px;
+            border-collapse: collapse;
+            border: 1px solid #e1e6d8;
+        }
+
+        .admin-resources th {
+            background: #556b2f;
+            color: white;
+            padding: 14px 12px;
+            text-align: left;
+        }
+
+        .admin-resources td {
+            padding: 13px 12px;
+            border-bottom: 1px solid #e5e9df;
+            text-align: left;
+        }
+
+        .admin-resources tbody tr:hover {
+            background: #f4f6ef;
+        }
+
+        @media (max-width: 600px) {
+            .admin-resources .container {
+                width: 96%;
+                padding: 15px;
+            }
+
+            .admin-resources h1 {
+                font-size: 22px;
+            }
+
+            .admin-resources form {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body class="admin-resources">
+
+<h1>Manage Campus Resources</h1>
+
+<div class="container">
+
+    <button onclick="window.location.href='admin-dashboard.html'">
+        Back to Dashboard
+    </button>
+
+    <h2>Add New Resource</h2>
+
+    <form id="resourceForm">
+
+        <input type="text" id="name"
+               placeholder="Resource Name" required>
+
+        <input type="text" id="type"
+               placeholder="Resource Type" required>
+
+        <input type="text" id="location"
+               placeholder="Location" required>
+
+        <input type="number" id="capacity"
+               placeholder="Capacity" required>
+
+        <button type="submit">Add Resource</button>
+
+    </form>
+
+    <h2>All Resources</h2>
+
+    <table>
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Type</th>
+            <th>Location</th>
+            <th>Capacity</th>
+            <th>Availability</th>
+            <th>Action</th>
+        </tr>
+        </thead>
+
+        <tbody id="resourceTableBody">
+        <tr>
+            <td colspan="7">Loading resources...</td>
+        </tr>
+        </tbody>
+    </table>
+
+</div>
+
+<script src="admin-resources.js"></script>
+
+</body>
+</html>

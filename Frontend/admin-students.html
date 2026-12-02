@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Students | Smart Campus</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body.admin-students {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background: #f4f6ef;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+
+        .admin-students h1 {
+            background: #556b2f;
+            color: white;
+            padding: 25px;
+            margin: 0 0 35px;
+            text-align: center;
+        }
+
+        .admin-students .container {
+            width: 92%;
+            max-width: 1200px;
+            margin: 0 auto 40px;
+            padding: 25px;
+            background: white;
+            border-radius: 14px;
+            box-shadow: 0 5px 20px rgba(55, 75, 35, 0.08);
+            box-sizing: border-box;
+            overflow-x: auto;
+        }
+
+        .admin-students h2 {
+            color: #556b2f;
+            margin: 10px 0 20px;
+        }
+
+        .admin-students button {
+            background: #556b2f;
+            color: white;
+            border: none;
+            padding: 11px 18px;
+            border-radius: 7px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .admin-students button:hover {
+            background: #405321;
+        }
+
+        .admin-students table {
+            width: 100%;
+            min-width: 650px;
+            border-collapse: collapse;
+            border: 1px solid #e1e6d8;
+        }
+
+        .admin-students th {
+            background: #556b2f;
+            color: white;
+            padding: 14px 12px;
+            text-align: left;
+        }
+
+        .admin-students td {
+            padding: 13px 12px;
+            border-bottom: 1px solid #e5e9df;
+            text-align: left;
+        }
+
+        .admin-students tbody tr:hover {
+            background: #f4f6ef;
+        }
+
+        @media (max-width: 600px) {
+            .admin-students .container {
+                width: 96%;
+                padding: 15px;
+            }
+
+            .admin-students h1 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body class="admin-students">
+
+<h1>Registered Students</h1>
+
+<div class="container">
+
+    <button onclick="window.location.href='admin-dashboard.html'">
+        Back to Dashboard
+    </button>
+
+    <h2>All Students</h2>
+
+    <table>
+        <thead>
+        <tr>
+            <th>Student ID</th>
+            <th>Full Name</th>
+            <th>Email</th>
+            <th>Department</th>
+            <th>Study Year</th>
+        </tr>
+        </thead>
+
+        <tbody id="studentTableBody">
+        <tr>
+            <td colspan="5">Loading students...</td>
+        </tr>
+        </tbody>
+    </table>
+
+</div>
+
+<script src="admin-students.js"></script>
+
+</body>
+</html>

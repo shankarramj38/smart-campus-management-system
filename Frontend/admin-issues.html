@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Issues | Smart Campus</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body.admin-issues {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background: #f4f6ef;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+
+        .admin-issues h1 {
+            background: #556b2f;
+            color: white;
+            padding: 25px;
+            margin: 0 0 35px;
+            text-align: center;
+        }
+
+        .admin-issues .container {
+            width: 92%;
+            max-width: 1200px;
+            margin: 0 auto 40px;
+            padding: 25px;
+            background: white;
+            border-radius: 14px;
+            box-shadow: 0 5px 20px rgba(55, 75, 35, 0.08);
+            box-sizing: border-box;
+            overflow-x: auto;
+        }
+
+        .admin-issues button {
+            background: #556b2f;
+            color: white;
+            border: none;
+            padding: 11px 18px;
+            border-radius: 7px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .admin-issues button:hover {
+            background: #405321;
+        }
+
+        .admin-issues table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 750px;
+            border: 1px solid #e1e6d8;
+        }
+
+        .admin-issues th {
+            background: #556b2f;
+            color: white;
+            padding: 14px 12px;
+            text-align: left;
+        }
+
+        .admin-issues td {
+            padding: 13px 12px;
+            border-bottom: 1px solid #e5e9df;
+            text-align: left;
+        }
+
+        .admin-issues tbody tr:hover {
+            background: #f4f6ef;
+        }
+
+        @media (max-width: 600px) {
+            .admin-issues .container {
+                width: 96%;
+                padding: 15px;
+            }
+
+            .admin-issues h1 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body class="admin-issues">
+
+<h1>Manage Student Issues</h1>
+
+<div class="container">
+
+    <button onclick="window.location.href='admin-dashboard.html'">
+        Back to Dashboard
+    </button>
+
+    <table>
+        <thead>
+        <tr>
+            <th>Issue ID</th>
+            <th>Student</th>
+            <th>Title</th>
+            <th>Description</th>
+            <th>Reported Date</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+        </thead>
+
+        <tbody id="issueTableBody">
+        <tr>
+            <td colspan="7">Loading issues...</td>
+        </tr>
+        </tbody>
+    </table>
+
+</div>
+
+<script src="admin-issues.js"></script>
+
+</body>
+</html>
